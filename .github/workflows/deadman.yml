@@ -1,0 +1,83 @@
+name: upstream-sync-deadman
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check-heartbeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the workstation heartbeat and alert Discord when stale
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_HOME_CHANNEL: ${{ secrets.DISCORD_HOME_CHANNEL }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import time
+          import urllib.error
+          import urllib.request
+          from datetime import UTC, datetime
+
+          URL = "https://raw.githubusercontent.com/adurham/hermes-deadman/heartbeat/heartbeat.json"
+          alerts = []
+
+          def parse_ts(value):
+              if not value:
+                  return None
+              try:
+                  return datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC).timestamp()
+              except ValueError:
+                  return None
+
+          try:
+              req = urllib.request.Request(f"{URL}?t={int(time.time())}", headers={"User-Agent": "hermes-deadman"})
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  hb = json.loads(resp.read().decode("utf-8"))
+          except Exception as exc:
+              hb = None
+              alerts.append(f"heartbeat unreadable: {exc}")
+
+          now = time.time()
+          if isinstance(hb, dict):
+              updated = parse_ts(hb.get("updated_at"))
+              if updated is None or now - updated > 3 * 3600:
+                  alerts.append(f"workstation heartbeat stale (updated_at={hb.get('updated_at')})")
+              state = hb.get("state") if isinstance(hb.get("state"), dict) else {}
+              last_ok = parse_ts(state.get("last_success"))
+              if last_ok is None or now - last_ok > 14 * 3600:
+                  alerts.append(f"sync last_success stale ({state.get('last_success')})")
+              tip = str(state.get("last_origin_tip") or "")[:12]
+              if not tip:
+                  alerts.append("sync state has no last_origin_tip")
+          elif hb is not None:
+              alerts.append("heartbeat is not a JSON object")
+
+          if not alerts:
+              print("deadman OK")
+              raise SystemExit(0)
+
+          message = "upstream-sync DEADMAN: " + "; ".join(alerts)
+          print(message)
+          token = os.environ.get("DISCORD_BOT_TOKEN", "")
+          channel = os.environ.get("DISCORD_HOME_CHANNEL", "")
+          if not token or not channel:
+              print("missing Discord secrets")
+              raise SystemExit(1)
+          body = json.dumps({"content": message}).encode("utf-8")
+          req = urllib.request.Request(
+              f"https://discord.com/api/v10/channels/{channel}/messages",
+              data=body,
+              headers={"Authorization": f"Bot {token}", "Content-Type": "application/json"},
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              print("discord status", resp.status)
+          raise SystemExit(1)
+          PY
