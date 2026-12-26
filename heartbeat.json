@@ -1,0 +1,641 @@
+{
+  "updated_at": "2026-12-26T17:00:24Z",
+  "watchdog_at": 1798304424,
+  "state": {
+    "driver_sha256": "04b126846bd022a245ada206aeee11e931f0d3676c021c2481214d9a267222f3",
+    "gate_failures": {
+      "bfc3c81caa28:6c69845eb3c9:1c3b7c84b682": 1
+    },
+    "last_error": {
+      "at": "2026-12-21T19:46:41Z",
+      "kind": "gate-failed",
+      "tag": "v1.0.8"
+    },
+    "last_land": {
+      "at": "2026-12-25T22:26:58Z",
+      "sha": "e9e94ad491a0cd9b72e47308e17ae1980dc5ea3c",
+      "tag": "v1.1.1"
+    },
+    "last_origin_tip": "78a9b70144396cae6f2babe54be6eb94ef9ccb9c",
+    "last_run": "2026-12-26T12:00:05Z",
+    "last_success": "2026-12-26T12:00:05Z",
+    "notified": {
+      "gate-notice:v1.0.8": {
+        "ts": 1797883872,
+        "value": "4ed3deb73cc7"
+      },
+      "line-jump": {
+        "ts": 1797459236,
+        "value": "v2026.9.24"
+      },
+      "promotion:v1.0.6-promoted": {
+        "ts": 1797508812,
+        "value": "b57b0c4b36aee1320ee112834c1918a4f85c5431"
+      },
+      "promotion:v1.0.8-promoted": {
+        "ts": 1797898584,
+        "value": "4ed3deb73cc7c281ef28aa0df693a07c2262b3c3"
+      },
+      "promotion:v1.1.1-promoted": {
+        "ts": 1798264811,
+        "value": "e9e94ad491a0cd9b72e47308e17ae1980dc5ea3c"
+      },
+      "sensitive:v1.0.6": {
+        "ts": 1797463310,
+        "value": "hermes_cli/update_contract_gate.py,scripts/fork/foreman_overlay/0001-compact-notes-handle-plain-strings.patch,scripts/fork/foreman_overlay/0002-verified-upstream-release-exclusion.patch,scripts/fork/foreman_overlay/0003-release-merge-gate-within-budget.patch,scripts/fork/foreman_overlay/0004-push-of-several-branches.patch,scripts/fork/foreman_overlay/0005-multi-ref-release-exclusion.patch"
+      },
+      "sensitive:v1.0.8": {
+        "ts": 1797768015,
+        "value": "scripts/check,scripts/check_bash_shebangs.py,scripts/check_desktop_design_tokens.py,scripts/check_no_tmp_literals.py,scripts/check_subprocess_stdin.py,scripts/pre_push.py"
+      },
+      "tag:v1.0.5": "handoff",
+      "tag:v1.0.6": {
+        "ts": 1797474036,
+        "value": "landed"
+      },
+      "tag:v1.0.8": {
+        "ts": 1797883883,
+        "value": "landed"
+      },
+      "tag:v1.1.1": {
+        "ts": 1798237618,
+        "value": "landed"
+      }
+    },
+    "promoted": {
+      "at": "2026-12-26T06:00:11Z",
+      "name": "v1.1.1-promoted",
+      "sha": "e9e94ad491a0cd9b72e47308e17ae1980dc5ea3c",
+      "tag": "v1.1.1"
+    },
+    "regress_gate": {
+      "tags": {}
+    },
+    "releases": {
+      "v0.21.6": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.21.7": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.22.0": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.22.1": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.22.2": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.22.3": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.22.4": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.22.5": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.22.6": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.22.7": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.23.0": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.23.1": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.23.2": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.23.3": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.23.4": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.23.5": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v0.23.6": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v1.0.0": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v1.0.1": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v1.0.2": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v1.0.3": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v1.0.4": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v1.0.5": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v1.0.6": {
+        "first_seen": "2026-12-16T23:21:48Z"
+      },
+      "v1.0.7": {
+        "first_seen": "2026-12-18T12:00:09Z"
+      },
+      "v1.0.8": {
+        "first_seen": "2026-12-20T12:00:09Z"
+      },
+      "v1.1.0": {
+        "first_seen": "2026-12-24T00:00:08Z"
+      },
+      "v1.1.1": {
+        "first_seen": "2026-12-25T00:00:08Z"
+      },
+      "v2026.7.20": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.7.30": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.8.13": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.8.16": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.8.18": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.8.19": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.8.27": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.8.3": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.8.31": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.9.11": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.9.14": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.9.21": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.9.24": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      },
+      "v2026.9.7": {
+        "first_seen": "2026-12-16T22:13:56Z"
+      }
+    },
+    "tags": {
+      "v1.0.5": {
+        "base": "d2a91e4877b0248a0641f03c78175bb320d13cfb",
+        "conflicts": [
+          "agent/account_usage.py",
+          "apps/desktop/src/app/settings/settings-manifest.ts",
+          "apps/desktop/src/app/shell/hooks/use-statusbar-items.test.tsx",
+          "apps/desktop/src/app/shell/hooks/use-statusbar-items.tsx",
+          "apps/desktop/src/components/assistant-ui/thread/list-session-scroll.test.tsx",
+          "apps/desktop/src/components/assistant-ui/thread/list.tsx",
+          "apps/desktop/src/components/assistant-ui/thread/use-thread-resize-pin.ts"
+        ],
+        "handoff": "/home/adam.durham/.hermes/cache/upstream_sync/handoff/v1.0.5.md",
+        "mode": "report",
+        "sha": "e84079c39520fd83a678a41cbeaab2c01dc4c114",
+        "status": "merged",
+        "tag": "v1.0.5",
+        "tier": 2,
+        "updated": "2026-12-16T19:34:38Z"
+      },
+      "v1.0.6": {
+        "base": "1ff67c969218631220eac39dfe5b10a3dc9153fb",
+        "bump": "patch",
+        "conflicts": [
+          "agent/prompt_builder.py",
+          "apps/desktop/src/app/contrib/wiring.tsx",
+          "hermes_cli/env_loader.py",
+          "tests/contracts/authority/test_subagent_ledger_contract.py"
+        ],
+        "deferred_github": [
+          ".github/codeql/trusted-functions.json",
+          ".github/workflows/catalog-dead-repos.yml",
+          ".github/workflows/fork-contract-gate.yml"
+        ],
+        "first_seen": "2026-12-16T23:21:50Z",
+        "landed_sha": "b57b0c4b36aee1320ee112834c1918a4f85c5431",
+        "last_error": "gate-failed",
+        "mode": "land",
+        "preview": {
+          "at": "2026-12-17T02:03:26Z",
+          "base": "4fe72de25112c9ef0cb8cb5805bf65f872b3666e",
+          "conflicts": [
+            "agent/prompt_builder.py",
+            "apps/desktop/src/app/contrib/wiring.tsx",
+            "hermes_cli/env_loader.py"
+          ],
+          "sensitive": [
+            "hermes_cli/update_contract_gate.py",
+            "scripts/fork/foreman_overlay/0001-compact-notes-handle-plain-strings.patch",
+            "scripts/fork/foreman_overlay/0002-verified-upstream-release-exclusion.patch",
+            "scripts/fork/foreman_overlay/0003-release-merge-gate-within-budget.patch",
+            "scripts/fork/foreman_overlay/0004-push-of-several-branches.patch",
+            "scripts/fork/foreman_overlay/0005-multi-ref-release-exclusion.patch",
+            "scripts/fork/foreman_overlay/0006-fd-redirection-is-not-a-refspec.patch",
+            "scripts/fork/foreman_overlay/README.md",
+            "scripts/fork/foreman_overlay/apply.sh",
+            "scripts/fork/foreman_overlay/tests/0004-push-of-several-branches-tests.patch",
+            "scripts/fork/foreman_overlay/tests/0005-multi-ref-release-exclusion-tests.patch",
+            "scripts/fork/foreman_overlay/tests/0006-fd-redirection-is-not-a-refspec-tests.patch",
+            "scripts/fork/seedguard_overlay/0001-never-splice-inside-json-escapes-or-tool-args.patch",
+            "scripts/fork/seedguard_overlay/0002-never-rewrite-opaque-provider-signatures.patch",
+            "scripts/fork/seedguard_overlay/README.md",
+            "scripts/fork/seedguard_overlay/apply.sh",
+            "scripts/fork/upstream_sync/README.md",
+            "scripts/fork/upstream_sync/arm.sh",
+            "scripts/fork/upstream_sync/deploy.sh",
+            "scripts/fork/upstream_sync/foreman_scan.py",
+            "scripts/fork/upstream_sync/gate.sh",
+            "scripts/fork/upstream_sync/install_landing_helper.sh",
+            "scripts/fork/upstream_sync/launchd/com.adurham.upstream-sync-deploy.plist",
+            "scripts/fork/upstream_sync/sync_upstream_release.py",
+            "scripts/fork/upstream_sync/systemd/upstream-sync-deploy.service",
+            "scripts/fork/upstream_sync/systemd/upstream-sync-deploy.timer",
+            "scripts/fork/upstream_sync/upstream_sync_deploy.py",
+            "scripts/fork/upstream_sync/upstream_sync_land.py"
+          ],
+          "sha": "bfc3c81caa2837c53baa6930c3c9a458b1c0acc0",
+          "tier": 2
+        },
+        "resolution_used": true,
+        "sensitive": [],
+        "sha": "bfc3c81caa2837c53baa6930c3c9a458b1c0acc0",
+        "soak_hours": 72.0,
+        "status": "landed",
+        "tag": "v1.0.6",
+        "tier": 1,
+        "updated": "2026-12-17T02:20:36Z"
+      },
+      "v1.0.7": {
+        "bump": "patch",
+        "first_seen": "2026-12-18T12:00:12Z",
+        "preview": {
+          "at": "2026-12-20T06:00:09Z",
+          "base": "9fbcab69596588f78cef5ccb92db6a0fb881499f",
+          "conflicts": [
+            "apps/desktop/src/app/chat/sidebar/portal/portal-session-filter.ts",
+            "apps/desktop/src/app/redesign/portal-shell.css",
+            "apps/desktop/src/components/assistant-ui/thread/list.tsx",
+            "apps/desktop/src/components/assistant-ui/thread/use-thread-resize-pin.ts",
+            "apps/desktop/src/lib/model-status-label.ts",
+            "apps/desktop/src/store/session-states.test.ts",
+            "gateway/session_authority.py",
+            "gateway/session_automation.py",
+            "hermes_cli/kanban_db.py",
+            "persistence/sqlite/authority/_admission_store.py",
+            "tests/gateway/test_local_viewer_usage.py",
+            "tools/website_policy.py"
+          ],
+          "sensitive": [],
+          "sha": "364f6582025d4c9c85690e1030924699f175b02d",
+          "tier": 2
+        },
+        "resolution_ready": false,
+        "resolution_request": "/home/adam.durham/.hermes/cache/upstream_sync/pending_resolution.json",
+        "sha": "364f6582025d4c9c85690e1030924699f175b02d",
+        "soak_hours": 72.0,
+        "status": "soaking",
+        "tag": "v1.0.7",
+        "updated": "2026-12-20T06:00:09Z"
+      },
+      "v1.0.8": {
+        "base": "47933a79f57d9d9ed79a3fe26ae4daa7720d2cb1",
+        "bump": "patch",
+        "conflicts": [
+          "agent/conversation_compression_scaffolding.py",
+          "agent/estop.py",
+          "agent/managed_worker.py",
+          "agent/subagents/spawn.py",
+          "agent/turn_empty_response.py",
+          "apps/desktop/src/app/chat/index.tsx",
+          "apps/desktop/src/app/chat/sidebar/portal/portal-session-filter.ts",
+          "apps/desktop/src/app/redesign/portal-shell.css",
+          "apps/desktop/src/components/assistant-ui/thread/list-session-scroll.test.tsx",
+          "apps/desktop/src/components/assistant-ui/thread/list.tsx",
+          "apps/desktop/src/components/assistant-ui/thread/use-thread-resize-pin.ts",
+          "apps/desktop/src/lib/model-status-label.ts",
+          "apps/desktop/src/store/session-states.test.ts",
+          "apps/desktop/src/types/hermes.ts",
+          "gateway/run_turn_persistence.py",
+          "gateway/session_authority.py",
+          "gateway/session_automation.py",
+          "gateway/session_managed_worker.py",
+          "gateway/session_queued_controls.py",
+          "hermes_cli/kanban_db.py",
+          "persistence/sqlite/authority/_admission_store.py",
+          "pnpm-lock.yaml",
+          "pnpm-workspace.yaml",
+          "scripts/boundary_lint_baseline.json",
+          "scripts/ci/state_db_access_allowlist.tsv",
+          "tests/agent/test_turn_recovery_autorecover.py",
+          "tests/gateway/test_local_viewer_usage.py",
+          "tools/browser_use_cli.py",
+          "tools/website_policy.py"
+        ],
+        "deferred_github": [
+          ".github/actions/setup-pm/README.md",
+          ".github/actions/setup-pm/action.yml",
+          ".github/actions/setup-windows-build-deps/action.yml",
+          ".github/codeql/trusted-functions.json",
+          ".github/workflows/README.md",
+          ".github/workflows/canary-e2e.yml",
+          ".github/workflows/catalog-dead-repos.yml",
+          ".github/workflows/deploy-site.yml",
+          ".github/workflows/desktop-release-linux.yml",
+          ".github/workflows/docker-preview.yml",
+          ".github/workflows/docker.yml",
+          ".github/workflows/fork-contract-gate.yml",
+          ".github/workflows/install-e2e.yml",
+          ".github/workflows/js-tests.yml",
+          ".github/workflows/language-packs-pin.yml",
+          ".github/workflows/sandbox-image.yml",
+          ".github/workflows/skills-index-freshness.yml"
+        ],
+        "first_seen": "2026-12-20T12:00:15Z",
+        "handoff": "/home/adam.durham/.hermes/cache/upstream_sync/handoff/v1.0.8.md",
+        "landed_sha": "4ed3deb73cc7c281ef28aa0df693a07c2262b3c3",
+        "last_error": "gate-failed",
+        "mode": "land",
+        "preview": {
+          "at": "2026-12-21T12:00:10Z",
+          "base": "4105f52bedded2f01a776c1d4aaf45cd80529b03",
+          "conflicts": [
+            "agent/conversation_compression_scaffolding.py",
+            "agent/estop.py",
+            "agent/managed_worker.py",
+            "agent/subagents/spawn.py",
+            "agent/turn_empty_response.py",
+            "apps/desktop/src/app/chat/index.tsx",
+            "apps/desktop/src/app/chat/sidebar/portal/portal-session-filter.ts",
+            "apps/desktop/src/app/redesign/portal-shell.css",
+            "apps/desktop/src/components/assistant-ui/thread/list-session-scroll.test.tsx",
+            "apps/desktop/src/components/assistant-ui/thread/list.tsx",
+            "apps/desktop/src/components/assistant-ui/thread/use-thread-resize-pin.ts",
+            "apps/desktop/src/lib/model-status-label.ts",
+            "apps/desktop/src/store/session-states.test.ts",
+            "apps/desktop/src/types/hermes.ts",
+            "gateway/run_turn_persistence.py",
+            "gateway/session_authority.py",
+            "gateway/session_automation.py",
+            "gateway/session_managed_worker.py",
+            "gateway/session_queued_controls.py",
+            "hermes_cli/kanban_db.py",
+            "persistence/sqlite/authority/_admission_store.py",
+            "pnpm-lock.yaml",
+            "pnpm-workspace.yaml",
+            "scripts/boundary_lint_baseline.json",
+            "tests/agent/test_turn_recovery_autorecover.py",
+            "tests/gateway/test_local_viewer_usage.py",
+            "tools/browser_use_cli.py",
+            "tools/website_policy.py"
+          ],
+          "sensitive": [],
+          "sha": "a6a705983d77be85fa50121eb5f7768f4f6c321d",
+          "tier": 2
+        },
+        "regress": {
+          "id": "v1.0.8__a6a705983d77__cea0a5a7f6f4__15a4b9b36a",
+          "started_at": "2026-12-21T18:39:23Z",
+          "started_id": "v1.0.8__a6a705983d77__cea0a5a7f6f4__15a4b9b36a",
+          "unit": "upstream-sync-regress-e838b8f06f",
+          "verdict": "running"
+        },
+        "resolution_ready": false,
+        "resolution_request": "/home/adam.durham/.hermes/cache/upstream_sync/pending_resolution.json",
+        "resolution_used": true,
+        "sensitive": [],
+        "sha": "a6a705983d77be85fa50121eb5f7768f4f6c321d",
+        "soak_anchor": "2026-12-18T12:00:09Z",
+        "soak_hours": 72.0,
+        "status": "landed",
+        "tag": "v1.0.8",
+        "tier": 1,
+        "updated": "2026-12-21T20:11:23Z"
+      },
+      "v1.1.0": {
+        "bump": "minor",
+        "first_seen": "2026-12-24T00:00:17Z",
+        "preview": {
+          "at": "2026-12-24T18:00:09Z",
+          "base": "450e9d5e45baff7927b538fa8cb4db44fc21b31b",
+          "conflicts": [
+            ".github/workflows/README.md",
+            "agent/interrupt_control.py",
+            "agent/prompt_builder.py",
+            "agent/tool_snapshot.py",
+            "agent/turn_context.py",
+            "approval/gate.py",
+            "approval/smart.py",
+            "apps/desktop/src/app/chat/session-drag.ts",
+            "apps/desktop/src/app/chat/session-tile.tsx",
+            "apps/desktop/src/app/chat/sidebar/simplified-global-nav.test.tsx",
+            "apps/desktop/src/app/contrib/hooks/use-session-tile-delegate.ts",
+            "apps/desktop/src/app/contrib/wiring.tsx",
+            "apps/desktop/src/app/settings/appearance-settings.tsx",
+            "apps/desktop/src/app/settings/settings-manifest.test.tsx",
+            "apps/desktop/src/components/assistant-ui/thread/list-session-scroll.test.tsx",
+            "apps/desktop/src/components/assistant-ui/thread/list.tsx",
+            "gateway/session_authority.py",
+            "gateway/session_queued_controls.py",
+            "hermes_cli/config.py",
+            "hermes_cli/config_defaults.py",
+            "hermes_cli/update_cmd.py",
+            "providers/__init__.py",
+            "scripts/boundary_lint_baseline.json",
+            "tests/acp_adapter/test_failed_turn_closure.py",
+            "tests/agent/test_provider_fallback.py",
+            "tests/hermes_cli/test_config_schema.py"
+          ],
+          "sensitive": [],
+          "sha": "064c0c9df2d1df27a813b5978bcd11fd757dcb2d",
+          "tier": 2
+        },
+        "regress": {
+          "confirmed": 0,
+          "dependency_inputs_changed": false,
+          "finished": "2026-12-24T06:00:20Z",
+          "flaky": 0,
+          "id": "v1.1.0__064c0c9df2d1__450e9d5e45ba__9e50116362",
+          "merged_test_python": "",
+          "provision_failed_at": "2026-12-24T06:00:20Z",
+          "report": "/home/adam.durham/.hermes/cache/upstream_sync/regress/v1.1.0__064c0c9df2d1__450e9d5e45ba__9e50116362/report.json",
+          "started_at": "2026-12-24T06:00:09Z",
+          "started_id": "v1.1.0__064c0c9df2d1__450e9d5e45ba__9e50116362",
+          "unit": "upstream-sync-regress-c0877aa00a",
+          "verdict": "provision_error"
+        },
+        "resolution_ready": true,
+        "resolution_request": "/home/adam.durham/.hermes/cache/upstream_sync/pending_resolution.json",
+        "sha": "064c0c9df2d1df27a813b5978bcd11fd757dcb2d",
+        "soak_anchor": "2026-12-24T00:00:08Z",
+        "soak_hours": 168.0,
+        "status": "soaking",
+        "tag": "v1.1.0",
+        "updated": "2026-12-24T18:00:08Z"
+      },
+      "v1.1.1": {
+        "base": "3318ac65ea8be21b328e5efab41abd97a21905f3",
+        "bump": "minor",
+        "conflicts": [
+          ".github/workflows/README.md",
+          ".github/workflows/deploy-site.yml",
+          ".github/workflows/skills-index-freshness.yml",
+          "agent/completion_notices/rendering.py",
+          "agent/interrupt_control.py",
+          "agent/prompt_builder.py",
+          "agent/subagents/child_run.py",
+          "agent/tool_snapshot.py",
+          "agent/turn_context.py",
+          "approval/gate.py",
+          "approval/smart.py",
+          "apps/desktop/src/app/chat/session-drag.ts",
+          "apps/desktop/src/app/chat/session-tile.tsx",
+          "apps/desktop/src/app/chat/sidebar/simplified-global-nav.test.tsx",
+          "apps/desktop/src/app/contrib/hooks/use-session-tile-delegate.ts",
+          "apps/desktop/src/app/contrib/wiring.tsx",
+          "apps/desktop/src/app/session/hooks/use-message-stream/index.ts",
+          "apps/desktop/src/app/settings/appearance-settings.tsx",
+          "apps/desktop/src/app/settings/settings-manifest.test.tsx",
+          "apps/desktop/src/components/assistant-ui/thread/list-session-scroll.test.tsx",
+          "apps/desktop/src/components/assistant-ui/thread/list.tsx",
+          "apps/desktop/src/types/hermes.ts",
+          "gateway/session_authority.py",
+          "gateway/session_queued_controls.py",
+          "hermes_cli/config.py",
+          "hermes_cli/config_defaults.py",
+          "hermes_cli/update_cmd.py",
+          "providers/__init__.py",
+          "scripts/boundary_lint_baseline.json",
+          "tests/acp_adapter/test_failed_turn_closure.py",
+          "tests/agent/test_provider_fallback.py",
+          "tests/hermes_cli/test_config_schema.py",
+          "tools/browser_use_cli.py",
+          "tui_gateway/methods_subagents.py"
+        ],
+        "deferred_github": [
+          ".github/CODEOWNERS",
+          ".github/actions/detect-changes/action.yml",
+          ".github/actions/setup-pm/README.md",
+          ".github/actions/setup-pm/action.yml",
+          ".github/actions/setup-windows-build-deps/action.yml",
+          ".github/codeql/trusted-functions.json",
+          ".github/workflows/README.md",
+          ".github/workflows/canary-e2e.yml",
+          ".github/workflows/catalog-dead-repos.yml",
+          ".github/workflows/ci.yaml",
+          ".github/workflows/deploy-site.yml",
+          ".github/workflows/desktop-perf.yml",
+          ".github/workflows/desktop-release-linux.yml",
+          ".github/workflows/docker-preview.yml",
+          ".github/workflows/docker.yml",
+          ".github/workflows/docs-site-checks.yml",
+          ".github/workflows/e2e-desktop-core.yml",
+          ".github/workflows/fork-contract-gate.yml",
+          ".github/workflows/install-e2e.yml",
+          ".github/workflows/js-tests.yml",
+          ".github/workflows/language-packs-pin.yml",
+          ".github/workflows/lint.yml",
+          ".github/workflows/plugin-catalog-ci.yml",
+          ".github/workflows/repo-guards.yml",
+          ".github/workflows/sandbox-image.yml",
+          ".github/workflows/sign-pm-inputs.yml",
+          ".github/workflows/skills-index-freshness.yml",
+          ".github/workflows/skills-index.yml",
+          ".github/workflows/tests.yml"
+        ],
+        "first_seen": "2026-12-25T00:00:12Z",
+        "landed_sha": "e9e94ad491a0cd9b72e47308e17ae1980dc5ea3c",
+        "mode": "land",
+        "preview": {
+          "at": "2026-12-25T18:44:43Z",
+          "base": "f2ebd955ec10743e069417452722d88e21309532",
+          "conflicts": [
+            ".github/workflows/README.md",
+            ".github/workflows/deploy-site.yml",
+            ".github/workflows/skills-index-freshness.yml",
+            "agent/completion_notices/rendering.py",
+            "agent/interrupt_control.py",
+            "agent/prompt_builder.py",
+            "agent/subagents/child_run.py",
+            "agent/tool_snapshot.py",
+            "agent/turn_context.py",
+            "approval/gate.py",
+            "approval/smart.py",
+            "apps/desktop/src/app/chat/session-drag.ts",
+            "apps/desktop/src/app/chat/session-tile.tsx",
+            "apps/desktop/src/app/chat/sidebar/simplified-global-nav.test.tsx",
+            "apps/desktop/src/app/contrib/hooks/use-session-tile-delegate.ts",
+            "apps/desktop/src/app/contrib/wiring.tsx",
+            "apps/desktop/src/app/session/hooks/use-message-stream/index.ts",
+            "apps/desktop/src/app/settings/appearance-settings.tsx",
+            "apps/desktop/src/app/settings/settings-manifest.test.tsx",
+            "apps/desktop/src/components/assistant-ui/thread/list-session-scroll.test.tsx",
+            "apps/desktop/src/components/assistant-ui/thread/list.tsx",
+            "apps/desktop/src/types/hermes.ts",
+            "gateway/session_authority.py",
+            "gateway/session_queued_controls.py",
+            "hermes_cli/config.py",
+            "hermes_cli/config_defaults.py",
+            "hermes_cli/update_cmd.py",
+            "providers/__init__.py",
+            "scripts/boundary_lint_baseline.json",
+            "tests/acp_adapter/test_failed_turn_closure.py",
+            "tests/agent/test_provider_fallback.py",
+            "tests/hermes_cli/test_config_schema.py",
+            "tools/browser_use_cli.py",
+            "tui_gateway/methods_subagents.py"
+          ],
+          "sensitive": [],
+          "sha": "4f19896848cf7d09d934ec99c12f1c2e6c7de6ec",
+          "tier": 2
+        },
+        "regress": {
+          "confirmed": 0,
+          "dependency_inputs_changed": false,
+          "finished": "2026-12-25T12:00:17Z",
+          "flaky": 0,
+          "id": "v1.1.1__4f19896848cf__3318ac65ea8b__e5e2c77803",
+          "merged_test_python": "",
+          "provision_failed_at": "2026-12-25T12:00:17Z",
+          "report": "/home/adam.durham/.hermes/cache/upstream_sync/regress/v1.1.1__4f19896848cf__1b043453e647__e24bf14d6d/report.json",
+          "started_at": "2026-12-25T19:40:37Z",
+          "started_id": "v1.1.1__4f19896848cf__3318ac65ea8b__e5e2c77803",
+          "unit": "upstream-sync-regress-78fb406c3e",
+          "verdict": "running"
+        },
+        "resolution_ready": false,
+        "resolution_request": "/home/adam.durham/.hermes/cache/upstream_sync/pending_resolution.json",
+        "resolution_used": true,
+        "sensitive": [],
+        "sha": "4f19896848cf7d09d934ec99c12f1c2e6c7de6ec",
+        "soak_anchor": "2026-12-24T00:00:08Z",
+        "soak_hours": 168.0,
+        "status": "landed",
+        "tag": "v1.1.1",
+        "tier": 1,
+        "updated": "2026-12-25T22:26:58Z"
+      }
+    }
+  }
+}
